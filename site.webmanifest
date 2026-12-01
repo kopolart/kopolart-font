@@ -1,0 +1,12 @@
+{
+  "name": "Kopolart Type",
+  "short_name": "Kopolart",
+  "description": "A free, open-source Latin serif family in 9 weights with true italics and two variable fonts.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f3eee3",
+  "theme_color": "#f3eee3",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

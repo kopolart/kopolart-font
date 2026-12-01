@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kopolart.github.io/kopolart-font/sitemap.xml

@@ -1,0 +1,6 @@
+fonttools>=4.50
+brotli
+skia-pathops
+uharfbuzz
+pillow
+numpy

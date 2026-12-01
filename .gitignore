@@ -1,0 +1,9 @@
+Thumbs.db
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Release archives are served from GitHub Releases
+downloads/*.zip

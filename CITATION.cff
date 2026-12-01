@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use Kopolart in a publication or product, please cite it as below."
+title: "Kopolart"
+abstract: "A free, open-source Latin serif family in nine weights with true italics and two variable fonts."
+authors:
+  - family-names: "Yousefi"
+    given-names: "Ali"
+    affiliation: "Kopolart Project"
+    website: "https://kopolart.ir"
+version: "1.0"
+date-released: "2026-01-01"
+license: "OFL-1.1"
+repository-code: "https://github.com/kopolart/kopolart-font"
+url: "https://kopolart.github.io/kopolart-font/"
+keywords:
+  - "font"
+  - "typeface"
+  - "serif"
+  - "variable font"
+  - "open source"
