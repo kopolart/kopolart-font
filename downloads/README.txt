@@ -2,7 +2,7 @@ KOPOLART 1.0
 ==============
 
 A Latin serif with a calligraphic pulse.
-Nine weights, true italics, two variable fonts, 603 glyphs.
+Nine weights, true italics, two variable fonts, 598 glyphs.
 
 CONTENTS
 --------

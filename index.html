@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Kopolart Type">
 <meta property="og:title" content="Kopolart — a Latin serif with a calligraphic pulse">
-<meta property="og:description" content="A free, open-source serif family in 9 weights, true italics and two variable fonts. 603 glyphs, 11,000+ kern pairs, SIL OFL 1.1.">
+<meta property="og:description" content="A free, open-source serif family in 9 weights, true italics and two variable fonts. 598 glyphs, 11,000+ kern pairs, SIL OFL 1.1.">
 <meta property="og:url" content="https://kopolart.github.io/kopolart-font/">
 <meta property="og:image" content="https://kopolart.github.io/kopolart-font/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -21,7 +21,7 @@
 <meta property="og:image:alt" content="Kopolart in black weight on a cream background">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Kopolart — a Latin serif with a calligraphic pulse">
-<meta name="twitter:description" content="Free, open-source serif family: 9 weights, true italics, 2 variable fonts, 603 glyphs. SIL OFL 1.1.">
+<meta name="twitter:description" content="Free, open-source serif family: 9 weights, true italics, 2 variable fonts, 598 glyphs. SIL OFL 1.1.">
 <meta name="twitter:image" content="https://kopolart.github.io/kopolart-font/assets/og-image.png">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/og-image.png">
@@ -52,7 +52,7 @@
       "@type": "Product",
       "name": "Kopolart",
       "category": "Font",
-      "description": "A Latin serif type family: 9 weights, Roman and Italic, 2 variable fonts, 603 glyphs.",
+      "description": "A Latin serif type family: 9 weights, Roman and Italic, 2 variable fonts, 598 glyphs.",
       "image": "https://kopolart.github.io/kopolart-font/assets/og-image.png",
       "brand": { "@type": "Brand", "name": "Kopolart" },
       "author": { "@type": "Person", "name": "Ali Yousefi", "url": "https://kopolart.ir" },
@@ -143,16 +143,16 @@
   .nav-cta:hover{background:var(--ink);color:var(--paper)!important}
 
   header.hero{padding:64px 0 20px;position:relative;overflow:hidden}
-  .eyebrow{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:10px;color:var(--muted)}
+  .eyebrow{display:flex;justify-content:space-between;align-items:baseline;border-bottom:1px solid var(--ink);padding-bottom:10px;color:var(--muted);gap:6px 20px;flex-wrap:wrap}
   .hero-body{position:relative;padding:34px 0 0}
   h1{
     position:relative;z-index:1;margin:0;font-weight:900;
     font-size:clamp(58px,17.4vw,228px);line-height:.8;letter-spacing:-.045em;
   }
-  .tagline{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:36px;margin-top:28px;flex-wrap:wrap}
-  .tagline p{margin:0;font-size:clamp(20px,2.3vw,30px);font-weight:300;line-height:1.2;max-width:660px}
+  .tagline{position:relative;z-index:1;display:flex;justify-content:space-between;align-items:flex-end;gap:20px 36px;margin-top:28px;flex-wrap:wrap;min-width:0}
+  .tagline p{margin:0;font-size:clamp(20px,2.3vw,30px);font-weight:300;line-height:1.2;max-width:660px;min-width:0;overflow-wrap:break-word}
   .tagline p em{font-style:italic}
-  .meta{color:var(--muted);text-align:right;line-height:1.75;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+  .meta{color:var(--muted);text-align:right;line-height:1.75;font-size:11px;letter-spacing:.08em;text-transform:uppercase;min-width:0;overflow-wrap:anywhere}
   .meta b{color:var(--ink);font-weight:600}
   .cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
   .btn{display:inline-flex;align-items:center;gap:10px;padding:13px 20px;font-size:12px;letter-spacing:.1em;text-transform:uppercase;border:1px solid var(--ink);transition:all .16s}
@@ -162,7 +162,7 @@
   .btn .arr{font-size:15px;line-height:1}
 
   section{padding:58px 0 6px}
-  .sec-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:30px;gap:20px}
+  .sec-head{display:flex;justify-content:space-between;align-items:baseline;border-top:1px solid var(--ink);padding-top:12px;margin-bottom:30px;gap:8px 20px;flex-wrap:wrap}
   .sec-head h2{margin:0;font-size:21px;font-weight:600;letter-spacing:-.01em}
   .sec-head .num{font-size:12px;color:var(--accent);font-weight:600;letter-spacing:.14em}
   .lede{max-width:720px;font-size:17px;line-height:1.58;font-weight:300;margin:0 0 26px}
@@ -215,11 +215,6 @@
   .cell{border-right:1px solid var(--rule);border-bottom:1px solid var(--rule);min-height:86px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px}
   .cell b{font-size:30px;font-weight:400;line-height:1}
   .cell i{font-style:normal;font-size:8px;letter-spacing:.03em;color:var(--muted);font-variant-numeric:tabular-nums}
-  .alts{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--rule);border-top:0}
-  .alt{display:flex;flex-direction:column;align-items:center;gap:6px;padding:18px 10px;border-right:1px solid var(--rule)}
-  .alt:last-child{border-right:0}
-  .alt b{font-weight:400;font-size:40px;line-height:1}
-  .alt small{font-size:9px;letter-spacing:.04em;color:var(--muted);text-transform:uppercase}
 
   .sizes{display:grid;gap:20px}
   .size-row{display:grid;grid-template-columns:104px 1fr;gap:28px;align-items:baseline;border-bottom:1px solid var(--rule);padding-bottom:18px}
@@ -232,8 +227,8 @@
   .feat-name b{display:block;color:var(--ink);font-size:12px;letter-spacing:.02em;text-transform:none;margin-bottom:3px}
   .feat-demo{padding:14px 0;border-bottom:1px solid var(--rule);font-size:34px;line-height:1.3}
 
-  .kern{display:grid;grid-template-columns:1fr 1fr;gap:0 48px}
-  .kern div{border-bottom:1px solid var(--rule);padding:12px 0;font-size:46px;line-height:1.1;white-space:nowrap}
+  .kern{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0 48px}
+  .kern div{border-bottom:1px solid var(--rule);padding:12px 0;font-size:clamp(28px,4.2vw,46px);line-height:1.15;white-space:normal;overflow-wrap:anywhere;min-width:0}
   .kern div span{font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);display:block;margin-bottom:4px}
 
   .quote{font-size:clamp(26px,3.4vw,44px);line-height:1.18;font-weight:300;letter-spacing:-.01em;max-width:900px;margin:0}
@@ -290,10 +285,16 @@
     table.weights td.sample{font-size:19px}
     table.weights td.name{width:82px}
     table.weights td.w{width:40px}
-    .alts{grid-template-columns:1fr 1fr}
-    .alt:nth-child(2){border-right:0}
-    .alt:nth-child(1),.alt:nth-child(2){border-bottom:1px solid var(--rule)}
     .nav-links a[href="https://github.com/kopolart/kopolart-font"],.nav-links a[href="https://kopolart.ir"]{display:none}
+    .sec-head{gap:6px 16px}
+    .sec-head h2{font-size:19px}
+    .eyebrow{gap:6px 16px}
+    .tagline{gap:16px}
+    .meta{text-align:left}
+    .feat-grid{grid-template-columns:1fr}
+    .feat-name{padding:14px 0 0;border-bottom:0}
+    .feat-demo{padding:6px 0 14px}
+    table.weights td.sample{font-size:18px;white-space:normal;overflow-wrap:anywhere}
   }
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto}
@@ -332,7 +333,7 @@
         <div class="meta">
           <b>18 styles</b> · 9 weights × 2 italics<br>
           <b>2 variable fonts</b> · wght 100–900<br>
-          <b>603 glyphs</b> · 11,000+ kern pairs
+          <b>598 glyphs</b> · 11,000+ kern pairs
         </div>
       </div>
       <div class="cta-row">
@@ -401,12 +402,6 @@
       <span class="mono" id="glyphCount" style="color:var(--muted)">186 characters</span>
     </div>
     <div class="grid" id="glyphGrid"></div>
-    <div class="alts">
-      <div class="alt"><b style="font-feature-settings:'ss01' 1">a</b><small>ss01 · single-storey a</small></div>
-      <div class="alt"><b style="font-feature-settings:'ss02' 1">g</b><small>ss02 · single-storey g</small></div>
-      <div class="alt"><b style="font-feature-settings:'ss03' 1">y k</b><small>ss03 · straight-tail y</small></div>
-      <div class="alt"><b style="font-feature-settings:'ss04' 1">&amp;</b><small>ss04 · alternate ampersand</small></div>
-    </div>
   </div>
 </section>
 
@@ -423,7 +418,7 @@
 
 <section id="features">
   <div class="wrap">
-    <div class="sec-head"><h2>OpenType features</h2><span class="num">06 / 18 FEATURES</span></div>
+    <div class="sec-head"><h2>OpenType features</h2><span class="num">06 / OPENTYPE</span></div>
     <div class="feat-grid" id="featGrid"></div>
   </div>
 </section>
@@ -577,10 +572,6 @@
     ["case","H-(Y) [Z]","case-sensitive punctuation"],
     ["sups","x2 + y3","superiors"],
     ["subs","H2O CO2","inferiors"],
-    ["ss01","a a a","single-storey a"],
-    ["ss02","g g g","single-storey g"],
-    ["ss03","y k","straight-tail y, simplified k"],
-    ["ss04","& &","alternate ampersand"]
   ];
   var fg = document.getElementById("featGrid");
   feats.forEach(function(f){

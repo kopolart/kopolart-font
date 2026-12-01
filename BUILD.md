@@ -90,7 +90,7 @@ The full working copy contains those directories. The public repository ships th
 
 ## QA checklist
 
-- [x] 603 glyphs in every style, identical glyph order
+- [x] 598 glyphs in every style, identical glyph order
 - [x] 446 cmap entries; no missing Latin-1 or Latin Extended-A
 - [x] `hmtx` advances positive and sidebearings sane at every weight
 - [x] Variable fonts interpolate without contour or point-count mismatches

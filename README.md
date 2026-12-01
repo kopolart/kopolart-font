@@ -4,7 +4,7 @@
 
 [![License: OFL 1.1](https://img.shields.io/badge/license-OFL%201.1-b03826?style=flat-square)](LICENSE)
 [![Styles: 18](https://img.shields.io/badge/styles-18-181410?style=flat-square)](#the-family)
-[![Glyphs: 603](https://img.shields.io/badge/glyphs-603-181410?style=flat-square)](#character-set)
+[![Glyphs: 598](https://img.shields.io/badge/glyphs-598-181410?style=flat-square)](#character-set)
 [![Variable: 100-900](https://img.shields.io/badge/variable-100%E2%80%93900-b03826?style=flat-square)](#variable-fonts)
 
 [**Live specimen**](https://kopolart.github.io/kopolart-font/) · [**Download 1.0**](https://github.com/kopolart/kopolart-font/releases/download/v1.0/Kopolart-1.0.zip) · [**kopolart.ir**](https://kopolart.ir) · [**License**](LICENSE)
@@ -21,7 +21,7 @@ Kopolart is a humanist serif derived from **Averia Serif Libre** by Dan Sayers, 
 |---|---|
 | **Styles** | 9 weights × Roman & Italic = 18 static styles |
 | **Variable axes** | `wght` 100–900 (Roman and Italic) |
-| **Glyphs** | 603 per style |
+| **Glyphs** | 598 per style |
 | **Kerning** | 11,000+ pairs; 3,000+ at ≥ 8 units |
 | **UPM** | 1000 |
 | **Formats** | TTF, OTF, WOFF2, variable TTF |
@@ -130,7 +130,6 @@ h1 { font-variation-settings: "wght" 900; }
 - Five figure sets: lining, oldstyle, tabular, proportional, fractions
 - Superiors and inferiors
 - Discretionary ligatures: `st ct sp ch ck`
-- Stylistic sets: `ss01` single-storey **a**, `ss02` single-storey **g**, `ss03` straight-tail **y** and simplified **k**, `ss04` alternate **&**
 
 ---
 
